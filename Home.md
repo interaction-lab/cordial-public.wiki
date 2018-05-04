@@ -7,7 +7,7 @@ To install:
 * sudo apt-get install awscli
 
 * aws configure
-* * input keys, region = us-east-1
+  * put in saved keys from first step; region = us-east-1
 
 * rosrun hlpr_dialogue_production test_action_client.py
 
